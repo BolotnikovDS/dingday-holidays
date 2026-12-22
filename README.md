@@ -1,0 +1,20 @@
+# DingDay holiday calendars
+
+Public dates for DingDay, a shift calendar. [Get the latest edition](https://github.com/BolotnikovDS/dingday-holidays/releases/latest). No account is needed to download the data.
+
+Each release contains the same calendar file for every country. It contains no schedules, personal dates, pay information or alarms.
+
+| File | Contents |
+| --- | --- |
+| `world-holidays.bin` | DDH1 calendar data, with a shared dictionary of holiday names |
+| `world-holidays.sig` | Detached SHA-256 with RSA signature over the exact binary file. The verification key ships with the app. |
+| `holidays-LICENSE.txt` | Copyright and license notice for the source library |
+
+## Sources and scope
+
+Edition 1 covers 2024–2029. It includes 250 country and territory codes and 660 subdivisions. No dates are available for BV, HM and IO, or for LK in 2028–2029. Regional coverage varies. Future holidays and substitute days may change. The calendar is a reference. Working hours and premiums depend on your schedule and employment terms.
+
+- [Holidays 0.111](https://pypi.org/project/holidays/0.111/) under the [MIT license](https://github.com/vacanza/holidays/blob/main/LICENSE) supplies dates, names, translations and subdivisions. Additional translations are provided for common holidays. Names fall back to English when available.
+- Russia uses verified transferred, working and shortened days through 2027. See the [2027 calendar](https://xmlcalendar.ru/data/ru/2027/calendar.json) and [decree 1187](https://base.garant.ru/414931980/). Later years list recurring public holidays only.
+- Checks include the [US federal schedule](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/), [Brazilian federal calendar](https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026/) and Brazilian state rules including [Acre](https://agencia.ac.gov.br/wp-content/uploads/2025/12/Calendario-1-1.pdf), [Goiás](https://goias.gov.br/tem-feriadao-chegando-governo-de-goias-transfere-dia-do-servidor-publico-para-30-de-outubro/) and [São Paulo](https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/compilacao-lei-9497-05.03.1997.html).
+- Other checks include [Japan](https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html), [Estonia](https://www.tooelu.ee/en/24/working-time) and [New South Wales](https://www.nsw.gov.au/about-nsw/public-holidays). Ukrainian commemorations in this edition are informational.
