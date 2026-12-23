@@ -1,16 +1,28 @@
-# DingDay holiday calendars
+# DingDay holiday calendars and pay examples
 
-Public dates for DingDay, a shift calendar. [Get the latest edition](https://github.com/BolotnikovDS/dingday-holidays/releases/latest). No account is needed to download the data.
+[Get the latest public data](https://github.com/BolotnikovDS/dingday-holidays/releases/latest) for DingDay, a shift calendar. No account is needed. Everyone downloads the same files, regardless of country. They contain no personal schedules, pay records, dates or alarms.
 
-Each release contains the same calendar file for every country. It contains no schedules, personal dates, pay information or alarms.
+From release v3, the two catalogs share a download location. Their edition numbers, verification keys and update settings are independent. The app includes both public keys.
 
 | File | Contents |
 | --- | --- |
 | `world-holidays.bin` | DDH1 calendar data, with a shared dictionary of holiday names |
-| `world-holidays.sig` | Detached SHA-256 with RSA signature over the exact binary file. The verification key ships with the app. |
+| `world-holidays.sig` | SHA-256 with RSA signature over the exact calendar file |
 | `holidays-LICENSE.txt` | Copyright and license notice for the source library |
+| `pay-hints.tsv` | DDP1 pay examples by country, territory and month |
+| `pay-hints.sig` | SHA-256 with RSA signature over the exact pay examples file |
+| `pay-hints-sources.txt` | Format, scope notes and references by country or territory |
+| `pay-hints-LICENSE.txt` | Credits, changes and license for the compilation |
 
-## Sources and scope
+## Pay examples
+
+DingDay displays examples in empty fields. Only the values you enter count toward your pay. The applicable terms can vary by region, sector, agreement and shift. Check the [scope notes and sources](https://github.com/BolotnikovDS/dingday-holidays/releases/latest/download/pay-hints-sources.txt) before reusing a number.
+
+Edition 2 covers 250 country and territory codes. For December 2026, at least one example is available for 239 of them. For AQ, BV, EH, GS, HM, IO, KP, PN, TF, TK and UM the app provides units or input formats only.
+
+The review used Iftikhar Ahmad, WageIndicator Foundation, [Labour Law Database, with Codebook, v1](https://doi.org/10.5281/zenodo.12622552) (2024), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected fields, verified local sources and adapted the examples. See [credits and license](https://github.com/BolotnikovDS/dingday-holidays/releases/latest/download/pay-hints-LICENSE.txt).
+
+## Holiday calendars
 
 Editions 1 and 2 cover 2024–2029. They include 250 country and territory codes and 660 subdivisions. No dates are available for BV, HM and IO, or for LK in 2028–2029. Regional coverage varies. Future holidays and substitute days may change. The calendar is a reference. Working hours and premiums depend on your schedule and employment terms.
 
